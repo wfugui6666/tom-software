@@ -1,9 +1,9 @@
 # 下载工具（电脑软件）
 
-GitHub 开源项目，下载方式：打开项目链接，进 Releases 下载电脑版。
+点直达链接，在 Assets 里点 .exe/.msi 下载。
 
-- yt-dlp：github.com/yt-dlp/yt-dlp ，音视频下载工具。
-- qBittorrent：github.com/qbittorrent/qBittorrent ，开源种子下载客户端。
-- aria2：github.com/aria2/aria2 ，轻量多协议下载工具。
+- yt-dlp：exe直达 github.com/yt-dlp/yt-dlp/releases/latest ，音视频下载。
+- qBittorrent：exe直达 github.com/qbittorrent/qBittorrent/releases/latest ，种子下载。
+- aria2：exe直达 github.com/aria2/aria2/releases/latest ，多协议下载。
 
-只从项目 Releases 下载，不要下载盗版破解包。
+只下 exe/msi，不要下载盗版破解包。
