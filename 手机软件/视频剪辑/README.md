@@ -1,8 +1,8 @@
 # 视频剪辑（手机软件）
 
-这里放 tom 要下载的手机视频剪辑软件，只放安全正版官方渠道。
+GitHub 开源项目，下载方式：打开项目链接，进 Releases 下载安卓安装包。
 
-- 剪映：官方下载 https://www.jianying.com/ ，简单好用，模板多，适合日常剪视频。
-- CapCut：官方下载 https://www.capcut.com/ ，剪映国际版，功能丰富。
+- Open Video Editor：https://github.com/devhyper/open-video-editor ，安卓开源视频编辑器，简单剪辑。
+- FFmpegKit：https://github.com/arthenica/ffmpeg-kit ，视频处理工具库，适合进阶使用。
 
-下载方法：打开官方链接选手机版下载安装。不要下载盗版破解包。
+只从项目 Releases 下载，不要下载盗版破解包。
