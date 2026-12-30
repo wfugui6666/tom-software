@@ -1,8 +1,8 @@
 # AI工具（手机软件）
 
-GitHub 热门开源项目，下载方式：打开项目链接，进 Releases 下载安卓安装包。
+点直达链接，在 Assets 里点 .apk 下载安装。
 
-- PocketPal AI：https://github.com/a-ghorbani/pocketpal-ai ，在手机本地运行大语言模型聊天。
-- MLC LLM：https://github.com/mlc-ai/mlc-llm ，在手机本地运行大模型推理。
+- PocketPal AI：apk直达 github.com/a-ghorbani/pocketpal-ai/releases/latest ，手机本地大模型聊天。
+- Maid：apk直达 github.com/Mobile-Artificial-Intelligence/Maid/releases/latest ，手机本地 AI 聊天。
 
-只从项目 Releases 下载，不要下载盗版破解包。
+只下 apk，不要下载盗版破解包。
