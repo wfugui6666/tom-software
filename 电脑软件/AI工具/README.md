@@ -1,9 +1,9 @@
 # AI工具（电脑软件）
 
-GitHub 开源项目，下载方式：打开项目链接，进 Releases 下载电脑版。
+点直达链接，在 Assets 里点 .exe/.msi 下载安装。
 
-- Ollama：github.com/ollama/ollama ，在电脑本地运行大语言模型。
-- Open WebUI：github.com/open-webui/open-webui ，本地大模型的网页聊天界面。
+- Ollama：exe直达 github.com/ollama/ollama/releases/latest ，本地运行大模型。
+- GPT4All：exe直达 github.com/nomic-ai/gpt4all/releases/latest ，本地 AI 聊天。
 - Chatterfly：腾讯语音助手，链接未核实，请搜 Chatterfly 官方下载。
 
-只从项目 Releases 或官方入口下载，不要下载盗版破解包。
+只下 exe/msi，不要下载盗版破解包。
