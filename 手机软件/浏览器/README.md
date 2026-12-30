@@ -1,9 +1,8 @@
 # 浏览器（手机软件）
 
-GitHub 开源项目，下载方式：打开项目链接，进 Releases 下载安卓安装包。
+点直达链接，在 Assets 里点 .apk 下载安装。
 
-- Cromite：https://github.com/uazo/cromite ，带广告拦截和隐私增强的安卓浏览器。
-- Firefox Android：https://github.com/mozilla/firefox-android ，火狐安卓版开源项目。
-- Brave：https://github.com/brave/brave-core ，注重隐私的浏览器核心项目。
+- Cromite：apk直达 github.com/uazo/cromite/releases/latest ，广告拦截隐私浏览器。
+- Firefox：Releases 无 apk，去 F-Droid 下载 f-droid.org/packages/org.mozilla.firefox/ ，火狐安卓版。
 
-只从项目 Releases 下载，不要下载盗版破解包。
+只下 apk，不要下载盗版破解包。
