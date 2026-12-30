@@ -1,9 +1,9 @@
 # 系统工具（手机软件）
 
-GitHub 开源项目，下载方式：打开项目链接，进 Releases 下载安卓安装包。
+点直达链接，在 Assets 里点 .apk 下载安装。
 
-- Termux：https://github.com/termux/termux-app ，安卓终端模拟器。
-- Shizuku：https://github.com/RikkaApps/Shizuku ，让应用使用系统 API 的工具。
-- Aurora Store：https://github.com/whyorean/AuroraStore ，开源应用商店客户端。
+- Termux：apk直达 github.com/termux/termux-app/releases/latest ，安卓终端。
+- Shizuku：apk直达 github.com/RikkaApps/Shizuku/releases/latest ，系统 API 工具。
+- Aurora Store：apk直达 github.com/whyorean/AuroraStore/releases/latest ，开源应用商店。
 
-只从项目 Releases 下载，不要下载盗版破解包。
+只下 apk，不要下载盗版破解包。
