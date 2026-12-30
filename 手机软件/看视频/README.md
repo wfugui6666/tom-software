@@ -1,11 +1,9 @@
 # 看视频（手机软件）
 
-这里放 tom 要下载的手机看视频软件，只放安全正版官方渠道。
+GitHub 开源项目，下载方式：打开项目链接，进 Releases 下载安卓安装包。
 
-## 推荐：哔哩哔哩（手机版）
+- NewPipe：https://github.com/TeamNewPipe/NewPipe ，轻量开源视频播放客户端。
+- VLC for Android：https://github.com/videolan/vlc-android ，开源万能视频播放器安卓版。
+- mpv-android：https://github.com/mpv-android/mpv-android ，安卓开源视频播放器。
 
-热门好用的看视频软件，免费下载，内容丰富。
-
-官方下载链接：https://app.bilibili.com/
-
-下载方法：打开上面的哔哩哔哩官方下载中心链接，选安卓版下载，下载到手机后安装即可。不要下载盗版破解包。
+只从项目 Releases 下载，不要下载盗版破解包。
