@@ -1,11 +1,9 @@
 # 听音乐（手机软件）
 
-这里放 tom 要下载的手机听音乐软件，只放安全正版官方渠道。
+GitHub 开源项目，下载方式：打开项目链接，进 Releases 下载安卓安装包。
 
-## 推荐：QQ音乐（安卓手机版）
+- AntennaPod：https://github.com/AntennaPod/AntennaPod ，开源播客和音频播放器。
+- Auxio：https://github.com/OxygenCobalt/Auxio ，简洁的安卓本地音乐播放器。
+- Retro Music Player：https://github.com/retromusicplayer/RetroMusicPlayer ，安卓开源音乐播放器。
 
-热门好用的听歌软件，免费下载，正版曲库丰富。
-
-官方下载链接：https://y.qq.com/download/index.html
-
-下载方法：打开上面的 QQ音乐官方下载页，选安卓版下载，下载到手机后安装即可。不要下载盗版破解包。
+只从项目 Releases 下载，不要下载盗版破解包。
