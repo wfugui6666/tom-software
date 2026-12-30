@@ -1,9 +1,9 @@
 # 看视频（电脑软件）
 
-GitHub 开源项目，下载方式：打开项目链接，进 Releases 下载电脑版。
+只找合法内容源，不用盗版影视聚合站。点直达链接，在 Assets 里点 .exe/.msi 下载。
 
-- VLC：github.com/videolan/vlc ，开源万能视频播放器。
-- Jellyfin：github.com/jellyfin/jellyfin ，开源媒体服务器，管理影视库。
-- mpv：github.com/mpv-player/mpv ，轻量开源视频播放器。
+- Jellyfin：内容来源自建影视库，exe直达 github.com/jellyfin/jellyfin/releases/latest ，管理自己的电影库。
+- Kodi：内容来源本地/自建库和官方插件，exe直达 github.com/xbmc/xbmc/releases/latest ，媒体中心。
+- VLC：内容来源本地文件，exe直达 github.com/videolan/vlc/releases/latest ，万能播放器。
 
-只从项目 Releases 下载，不要下载盗版破解包。
+只下 exe/msi，不要下载盗版破解包。
